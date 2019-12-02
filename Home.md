@@ -7,3 +7,6 @@ Welcome to the RaspiMonitor wiki!
 ## PROD
 - [[How to deploy on RaspberryPi]]
 - [[RaspberryPiにデプロイする方法(JAPANESE)]]
+
+## SETTINGS
+- [[アプリケーションの状況監視]]
